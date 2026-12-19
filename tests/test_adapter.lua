@@ -207,7 +207,7 @@ assert(noPawnWorld.reason == 'pawn_world_unavailable' and noPawnWorld.pawnWorldC
 pawn.GetWorld = function() return world end
 local otherWorld = object({}, { GetAddress = function() return 'other-world' end })
 pawn.GetWorld = function() return otherWorld end
-assert(adapter:discover().reason == 'world_mismatch', 'reciprocal ownership does not bypass world gates')
+assert(adapter:discover().reason == 'world_mismatch', 'reciprocal ownership does not satisfy world gates')
 pawn.GetWorld = function() return world end
 
 console.GetConsoleVariableIntValue = callable(function() return 0 end)

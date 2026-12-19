@@ -159,10 +159,10 @@ assertNoFog(noopAdapter)
 
 local readFailureConfig = enabledConfig()
 local readFailureAdapter = makeAdapter(readFailureConfig)
-local injectedReadFailure = false
+local simulatedReadFailure = false
 readFailureAdapter.readOverride = function(self, name)
-    if not injectedReadFailure and #self.commands == 1 and name == 'r.AmbientOcclusionLevels' then
-        injectedReadFailure = true
+    if not simulatedReadFailure and #self.commands == 1 and name == 'r.AmbientOcclusionLevels' then
+        simulatedReadFailure = true
         return true, nil, 'mock_read_failure'
     end
     return false

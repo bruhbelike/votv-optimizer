@@ -13,12 +13,13 @@
 - The copied tree contains source text and synthetic test logs only.
 - The analyzer entry point is tools/Analyze-Session.ps1.
 - Direct smoke analysis of tests/fixtures/analyze-session/happy-balanced.log returned outcome=numeric_cycle_evidenced, verifiedNumericCycles=1, evidenceComplete=True, and unresolvedRestore=False.
-- git diff --cached --check passes for the prepared index.
+- Working-tree diff checks pass for the public snapshot.
 - Synthetic fixtures are explicitly labeled as non-runtime evidence.
-- No GitHub repository or remote has been created from this workspace yet.
+- GitHub remote: https://github.com/bruhbelike/votv-optimizer.
+- Local `main` matches `origin/main` at the public release baseline.
 
 ## Next steps
 
-1. Set the local Git author identity for the public repository.
-2. Create the first commit on main.
-3. Authenticate GitHub CLI, choose the owner/repository name, create the public repository, and push main.
+1. Keep the public snapshot limited to source code, Lua tests, and synthetic fixtures.
+2. Update the public release only after reviewing the diff and running the offline checks.
+3. Treat live runtime and performance validation as separate evidence.

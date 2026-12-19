@@ -28,7 +28,7 @@ local function getter(_, name) return state[name] end
 local console = obj({}, {GetConsoleVariableIntValue=getter,GetConsoleVariableFloatValue=getter,ExecuteConsoleCommand=function(_, w, command)
     commands=commands+1; local name,value=command:match('^(%S+)%s+(.+)$'); value=tonumber(value)
     local failureKey=name..' '..tostring(value)
-    if (failures[failureKey] or 0)>0 then failures[failureKey]=failures[failureKey]-1; error('injected mock command failure') end
+    if (failures[failureKey] or 0)>0 then failures[failureKey]=failures[failureKey]-1; error('simulated mock command failure') end
     if scenario == 'noop' then return end
     state[name]=value
 end})
