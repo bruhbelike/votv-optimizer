@@ -1,0 +1,7 @@
+{
+  "name": "VotVOptimizer",
+  "version_number": "0.1.4",
+  "website_url": "https://thunderstore.io/c/voices-of-the-void/",
+  "description": "UE4SS Lua poll-cadence telemetry and guarded renderer CVar presets for VotV Alpha 0.9.0.",
+  "dependencies": []
+}

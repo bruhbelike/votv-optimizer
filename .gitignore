@@ -1,0 +1,46 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local configuration and credentials
+.env
+.env.*
+*.local
+*.local.*
+*.secret
+*.secret.*
+
+# Generated output, caches, and temporary work
+build/
+dist/
+stage/
+artifacts/
+reports/
+work/
+outputs/
+.cache/
+.pytest_cache/
+__pycache__/
+node_modules/
+.tools/
+tmp/
+temp/
+
+# Compiled or packaged files
+*.dll
+*.exe
+*.pdb
+*.zip
+*.7z
+*.rar
+*.luac
+
+# Generic logs are local by default. The synthetic public fixtures below are kept.
+*.log
+!tests/fixtures/analyze-session/
+!tests/fixtures/analyze-session/*.log
+
+# PowerShell generated metadata
+*.ps1.xml

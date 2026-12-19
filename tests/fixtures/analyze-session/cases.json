@@ -1,0 +1,892 @@
+[
+  {
+    "name": "happy-balanced",
+    "outcome": "numeric_cycle_evidenced",
+    "cycles": 1,
+    "codes": [],
+    "extra": {
+      "baselineSnapshots": 2,
+      "restore": true,
+      "sessions": 1
+    }
+  },
+  {
+    "name": "happy-high-fps",
+    "outcome": "numeric_cycle_evidenced",
+    "cycles": 1,
+    "codes": [],
+    "extra": {
+      "restore": true,
+      "sessions": 1
+    }
+  },
+  {
+    "name": "equal-timestamps",
+    "outcome": "numeric_cycle_evidenced",
+    "cycles": 1,
+    "codes": [],
+    "extra": {}
+  },
+  {
+    "name": "two-independent-complete-sessions",
+    "outcome": "numeric_cycle_evidenced",
+    "cycles": 2,
+    "codes": [],
+    "extra": {
+      "restore": true,
+      "sessions": 2
+    }
+  },
+  {
+    "name": "float-tolerance",
+    "outcome": "numeric_cycle_evidenced",
+    "cycles": 1,
+    "codes": [],
+    "extra": {}
+  },
+  {
+    "name": "diagnostic-smoke",
+    "outcome": "f10_not_observed",
+    "cycles": 0,
+    "codes": [],
+    "extra": {
+      "baselineSnapshots": 1,
+      "restore": false,
+      "sessions": 1
+    }
+  },
+  {
+    "name": "auto-apply-not-f10",
+    "outcome": "f10_observed_no_complete_cycle",
+    "cycles": 0,
+    "codes": [],
+    "extra": {}
+  },
+  {
+    "name": "missing-startup",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_startup"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "legacy-schema1",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "wrong_schema"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "unknown-schema",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "wrong_schema"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "string-schema",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "wrong_schema"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "wrong-version",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "wrong_version"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "runid-not-session-id",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "wrong_version"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "false-dispatch",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "inconsistent_dispatch"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "missing-dispatch",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_dispatch_flag"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "pending-flag-missing",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_boolean"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "pending-flag-null",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_boolean"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "pending-flag-string-false",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_boolean"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "write-gate-false",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "gates_disabled_unresolved_restore",
+      "inconsistent_readback_state"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "missing-dirty-flag",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_boolean"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "unavailable-preflight-claim",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_verified_preflight"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "rejected-baseline_read_failed",
+    "outcome": "f10_observed_no_complete_cycle",
+    "cycles": 0,
+    "codes": [
+      "baseline_unavailable_or_mismatch"
+    ],
+    "extra": {
+      "restore": false
+    }
+  },
+  {
+    "name": "rejected-baseline_mismatch",
+    "outcome": "f10_observed_no_complete_cycle",
+    "cycles": 0,
+    "codes": [
+      "baseline_unavailable_or_mismatch"
+    ],
+    "extra": {
+      "restore": false
+    }
+  },
+  {
+    "name": "mismatched-on",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "unchanged-on",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "on_before_not_baseline",
+      "on_unchanged"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "numeric-string",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "culture-decimal-string",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "boolean-numeric",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "forged-counter",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "forged-changed-count",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "duplicate-cvar-row",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "missing-cvar-row",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "fog-managed-row",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "fog-not-excluded",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "missing-before",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "wrong-row-status",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "wrong-restored-baseline",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_readback_claim"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "restore-missing-reason",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_restore_metadata"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "restore-zero-attempt",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_restore_metadata"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "restore-counter-mismatch",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_restore_metadata"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "restore-pending-success",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_restore_metadata"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "missing-preflight",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_verified_preflight"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "array-preset",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_state_text"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "array-last-status",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_state_text"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "array-envelope-event",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_envelope"
+    ],
+    "extra": {
+      "lastSequence": 8
+    }
+  },
+  {
+    "name": "array-envelope-runid",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_envelope"
+    ],
+    "extra": {
+      "lastSequence": 8
+    }
+  },
+  {
+    "name": "array-envelope-worldidentity",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_envelope"
+    ],
+    "extra": {
+      "lastSequence": 8
+    }
+  },
+  {
+    "name": "array-previous-identity",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_world_transition"
+    ],
+    "extra": {
+      "lastSequence": 8
+    }
+  },
+  {
+    "name": "array-snapshot-row-status",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_snapshot_readback"
+    ],
+    "extra": {
+      "lastSequence": 8
+    }
+  },
+  {
+    "name": "array-sequence-then-valid",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_sequence",
+      "sequence_gap"
+    ],
+    "extra": {
+      "lastSequence": 8,
+      "diagnosticLines": {
+        "invalid_sequence": 5,
+        "sequence_gap": 6
+      }
+    }
+  },
+  {
+    "name": "array-timestamp-then-valid",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_timestamp"
+    ],
+    "extra": {
+      "lastSequence": 8,
+      "diagnosticLines": {
+        "invalid_timestamp": 5
+      }
+    }
+  },
+  {
+    "name": "map-restore-attempts",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_restore_attempts"
+    ],
+    "extra": {
+      "lastSequence": 8
+    }
+  },
+  {
+    "name": "forbidden-frame-samples",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "unexpected_frame_samples"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "sequence-gap",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "sequence_gap"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "sequence-reset",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "sequence_reset",
+      "missing_startup"
+    ],
+    "extra": {
+      "sessions": 2
+    }
+  },
+  {
+    "name": "time-regression",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "timestamp_regression",
+      "missing_startup"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "ue4ss-log-timestamp-regression",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "log_timestamp_regression",
+      "missing_startup"
+    ],
+    "extra": {
+      "diagnosticLines": {
+        "log_timestamp_regression": 6
+      },
+      "lastSequence": 8,
+      "sessions": 2
+    }
+  },
+  {
+    "name": "world-without-transition",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "world_without_transition"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "mixed-sessions-reused-runid-pointer",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "unanchored_restore"
+    ],
+    "extra": {
+      "unresolved": true,
+      "sessions": 2
+    }
+  },
+  {
+    "name": "world-loss-reused-pointer",
+    "outcome": "f10_observed_no_complete_cycle",
+    "cycles": 0,
+    "codes": [
+      "world_lost_unresolved",
+      "cross_world_restore"
+    ],
+    "extra": {
+      "restore": true
+    }
+  },
+  {
+    "name": "wrong-previous-world",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "world_previous_mismatch"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "unknown-event",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "unknown_event"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "record-truncated",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "record_truncated"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "sanitized-truncation",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "sanitized_or_truncated"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "logger-budget-exhausted",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "logging_interrupted"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "malformed-middle",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "malformed_json",
+      "sequence_gap"
+    ],
+    "extra": {
+      "diagnosticLines": {
+        "sequence_gap": 7,
+        "malformed_json": 6
+      }
+    }
+  },
+  {
+    "name": "duplicate-json-key",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "malformed_json"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "nan-json",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "malformed_json"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "infinite-json",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "malformed_json"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "comma-decimal-json",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "malformed_json"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "empty",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "no_json_records"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "legacy-unstructured",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "no_json_records"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "missing-prefix",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "no_json_records"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "top-level-array",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "malformed_json"
+    ],
+    "extra": {}
+  },
+  {
+    "name": "partial-rollback-pending",
+    "outcome": "restore_unresolved",
+    "cycles": 0,
+    "codes": [
+      "partial_or_failed_apply"
+    ],
+    "extra": {
+      "unresolved": true,
+      "restore": false
+    }
+  },
+  {
+    "name": "partial-missing-baseline-preflight",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "missing_verified_preflight"
+    ],
+    "extra": {
+      "unresolved": true
+    }
+  },
+  {
+    "name": "map-partial-attempted",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "invalid_failure_report"
+    ],
+    "extra": {
+      "unresolved": true
+    }
+  },
+  {
+    "name": "partial-rollback-recovered",
+    "outcome": "f10_observed_no_complete_cycle",
+    "cycles": 0,
+    "codes": [
+      "partial_or_failed_apply"
+    ],
+    "extra": {
+      "unresolved": false,
+      "restore": true
+    }
+  },
+  {
+    "name": "gates-disabled-during-pending",
+    "outcome": "restore_unresolved",
+    "cycles": 0,
+    "codes": [
+      "gates_disabled_unresolved_restore"
+    ],
+    "extra": {
+      "unresolved": true
+    }
+  },
+  {
+    "name": "failed-on-rollback-verified",
+    "outcome": "f10_observed_no_complete_cycle",
+    "cycles": 0,
+    "codes": [
+      "partial_or_failed_apply"
+    ],
+    "extra": {
+      "restore": true,
+      "unresolved": false
+    }
+  },
+  {
+    "name": "off-retry-unresolved",
+    "outcome": "restore_unresolved",
+    "cycles": 0,
+    "codes": [
+      "partial_or_failed_apply"
+    ],
+    "extra": {
+      "restore": false,
+      "unresolved": true
+    }
+  },
+  {
+    "name": "off-retry-recovered",
+    "outcome": "numeric_cycle_evidenced",
+    "cycles": 1,
+    "codes": [
+      "partial_or_failed_apply"
+    ],
+    "extra": {
+      "restore": true,
+      "unresolved": false
+    }
+  },
+  {
+    "name": "off-explicit-f10-retry-recovered",
+    "outcome": "numeric_cycle_evidenced",
+    "cycles": 1,
+    "codes": [
+      "partial_or_failed_apply"
+    ],
+    "extra": {
+      "unresolved": false,
+      "restore": true,
+      "lastIntent": "restore_retry"
+    }
+  },
+  {
+    "name": "unknown-schema-off-keeps-pending",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "wrong_schema"
+    ],
+    "extra": {
+      "unresolved": true,
+      "restore": false
+    }
+  },
+  {
+    "name": "reassert-rollback-on-off",
+    "outcome": "numeric_cycle_evidenced",
+    "cycles": 1,
+    "codes": [
+      "partial_or_failed_apply"
+    ],
+    "extra": {
+      "unresolved": false,
+      "rawCycles": 2,
+      "restore": true,
+      "nonF10Cycles": 1
+    }
+  },
+  {
+    "name": "reassert-prewrite-rollback",
+    "outcome": "f10_observed_no_complete_cycle",
+    "cycles": 0,
+    "codes": [
+      "partial_or_failed_apply"
+    ],
+    "extra": {
+      "unresolved": false,
+      "rawCycles": 1,
+      "restore": true,
+      "nonF10Cycles": 1
+    }
+  },
+  {
+    "name": "auto-gate-restore-no-f10-off",
+    "outcome": "f10_observed_no_complete_cycle",
+    "cycles": 0,
+    "codes": [
+      "gates_disabled_unresolved_restore"
+    ],
+    "extra": {
+      "unresolved": false,
+      "rawCycles": 1,
+      "restore": true,
+      "nonF10Cycles": 1
+    }
+  },
+  {
+    "name": "unanchored-off",
+    "outcome": "evidence_incomplete",
+    "cycles": 0,
+    "codes": [
+      "unanchored_restore"
+    ],
+    "extra": {
+      "restore": false
+    }
+  }
+]
